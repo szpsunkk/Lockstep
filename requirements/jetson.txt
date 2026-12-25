@@ -1,0 +1,7 @@
+# Keep the vendor-provided CUDA-enabled PyTorch build installed.
+# Install common runtime dependencies, then use: pip install --no-deps -e .
+transformers==4.51.3
+numpy>=1.24
+scipy>=1.10
+msgpack>=1
+PyYAML>=6

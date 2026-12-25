@@ -1,0 +1,728 @@
+[
+  {
+    "environment": "A",
+    "context": 8192,
+    "workload": "code",
+    "deletion": "update",
+    "models": {
+      "0": "qwen4",
+      "2": "qwen4",
+      "1": "qwen4"
+    },
+    "weights": {
+      "0": 1.0,
+      "2": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "0": {
+        "old_length": 8156,
+        "new_length": 8156,
+        "edits": [
+          {
+            "start": 153,
+            "stop": 156,
+            "replacement_length": 3
+          }
+        ]
+      },
+      "2": {
+        "old_length": 8156,
+        "new_length": 8156,
+        "edits": [
+          {
+            "start": 153,
+            "stop": 156,
+            "replacement_length": 3
+          }
+        ]
+      },
+      "1": {
+        "old_length": 8156,
+        "new_length": 8156,
+        "edits": [
+          {
+            "start": 153,
+            "stop": 156,
+            "replacement_length": 3
+          }
+        ]
+      }
+    },
+    "selected": {
+      "0": [
+        "A1",
+        "CB_10"
+      ],
+      "2": [
+        "A1",
+        "CB_10"
+      ],
+      "1": [
+        "A1",
+        "CB_10"
+      ]
+    },
+    "completion": {
+      "0": 3.5812976348744625,
+      "2": 3.597068893031209,
+      "1": 3.5819704572269613
+    },
+    "order": []
+  },
+  {
+    "environment": "A",
+    "context": 16384,
+    "workload": "d1",
+    "deletion": "strict",
+    "models": {
+      "0": "qwen4",
+      "2": "qwen4",
+      "1": "qwen4"
+    },
+    "weights": {
+      "0": 1.0,
+      "2": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "0": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "2": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      }
+    },
+    "selected": {
+      "0": [
+        "A4",
+        "REF"
+      ],
+      "2": [
+        "A4",
+        "REF"
+      ],
+      "1": [
+        "A4",
+        "REF"
+      ]
+    },
+    "completion": {
+      "0": 25.246696047252044,
+      "2": 26.64585880911909,
+      "1": 25.733183399075642
+    },
+    "order": []
+  },
+  {
+    "environment": "A",
+    "context": 16384,
+    "workload": "doc",
+    "deletion": "update",
+    "models": {
+      "0": "qwen4",
+      "2": "qwen4",
+      "1": "qwen4"
+    },
+    "weights": {
+      "0": 1.0,
+      "2": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "0": {
+        "old_length": 16377,
+        "new_length": 16381,
+        "edits": [
+          {
+            "start": 312,
+            "stop": 315,
+            "replacement_length": 7
+          }
+        ]
+      },
+      "2": {
+        "old_length": 16377,
+        "new_length": 16381,
+        "edits": [
+          {
+            "start": 312,
+            "stop": 315,
+            "replacement_length": 7
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16377,
+        "new_length": 16381,
+        "edits": [
+          {
+            "start": 312,
+            "stop": 315,
+            "replacement_length": 7
+          }
+        ]
+      }
+    },
+    "selected": {
+      "0": [
+        "A2",
+        "A2_20"
+      ],
+      "2": [
+        "A2",
+        "A2_20"
+      ],
+      "1": [
+        "A2",
+        "A2_20"
+      ]
+    },
+    "completion": {
+      "0": 14.045286314096302,
+      "2": 14.19476186297834,
+      "1": 14.022353522945195
+    },
+    "order": [
+      "0",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "environment": "B",
+    "context": 8192,
+    "workload": "code",
+    "deletion": "update",
+    "models": {
+      "2": "qwen17",
+      "0": "qwen4",
+      "1": "llama3"
+    },
+    "weights": {
+      "2": 1.0,
+      "0": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "2": {
+        "old_length": 8156,
+        "new_length": 8156,
+        "edits": [
+          {
+            "start": 153,
+            "stop": 156,
+            "replacement_length": 3
+          }
+        ]
+      },
+      "0": {
+        "old_length": 8156,
+        "new_length": 8156,
+        "edits": [
+          {
+            "start": 153,
+            "stop": 156,
+            "replacement_length": 3
+          }
+        ]
+      },
+      "1": {
+        "old_length": 8159,
+        "new_length": 8159,
+        "edits": [
+          {
+            "start": 155,
+            "stop": 158,
+            "replacement_length": 3
+          }
+        ]
+      }
+    },
+    "selected": {
+      "2": [
+        "A1",
+        "CB_10"
+      ],
+      "0": [
+        "A1",
+        "CB_10"
+      ],
+      "1": [
+        "A1",
+        "CB_10"
+      ]
+    },
+    "completion": {
+      "2": 1.902450412358076,
+      "0": 3.5849767434475863,
+      "1": 2.6550448079836437
+    },
+    "order": []
+  },
+  {
+    "environment": "B",
+    "context": 16384,
+    "workload": "d1",
+    "deletion": "strict",
+    "models": {
+      "2": "qwen17",
+      "1": "llama3",
+      "0": "qwen4"
+    },
+    "weights": {
+      "2": 1.0,
+      "1": 1.0,
+      "0": 1.0
+    },
+    "geometry": {
+      "2": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16408,
+        "new_length": 16380,
+        "edits": [
+          {
+            "start": 293,
+            "stop": 322,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "0": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      }
+    },
+    "selected": {
+      "2": [
+        "A4",
+        "REF"
+      ],
+      "1": [
+        "A4",
+        "REF"
+      ],
+      "0": [
+        "A4",
+        "REF"
+      ]
+    },
+    "completion": {
+      "2": 10.231941594043747,
+      "1": 16.427761101396754,
+      "0": 25.338401685236022
+    },
+    "order": []
+  },
+  {
+    "environment": "B",
+    "context": 16384,
+    "workload": "doc",
+    "deletion": "update",
+    "models": {
+      "2": "qwen17",
+      "0": "qwen4",
+      "1": "llama3"
+    },
+    "weights": {
+      "2": 1.0,
+      "0": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "2": {
+        "old_length": 16377,
+        "new_length": 16381,
+        "edits": [
+          {
+            "start": 312,
+            "stop": 315,
+            "replacement_length": 7
+          }
+        ]
+      },
+      "0": {
+        "old_length": 16377,
+        "new_length": 16381,
+        "edits": [
+          {
+            "start": 312,
+            "stop": 315,
+            "replacement_length": 7
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16381,
+        "new_length": 16385,
+        "edits": [
+          {
+            "start": 328,
+            "stop": 331,
+            "replacement_length": 7
+          }
+        ]
+      }
+    },
+    "selected": {
+      "2": [
+        "A4",
+        "REF"
+      ],
+      "0": [
+        "A2",
+        "A2_20"
+      ],
+      "1": [
+        "A1",
+        "WINDOW_50"
+      ]
+    },
+    "completion": {
+      "2": 10.231941594043747,
+      "1": 10.635934426714124,
+      "0": 14.454913049237803
+    },
+    "order": [
+      "0"
+    ]
+  },
+  {
+    "environment": "B",
+    "context": 8192,
+    "workload": "code",
+    "deletion": "update",
+    "models": {
+      "2": "qwen17",
+      "1": "llama3",
+      "0": "qwen4"
+    },
+    "weights": {
+      "2": 4.0,
+      "1": 2.0,
+      "0": 1.0
+    },
+    "geometry": {
+      "2": {
+        "old_length": 8139,
+        "new_length": 8140,
+        "edits": [
+          {
+            "start": 141,
+            "stop": 144,
+            "replacement_length": 4
+          }
+        ]
+      },
+      "1": {
+        "old_length": 8171,
+        "new_length": 8172,
+        "edits": [
+          {
+            "start": 143,
+            "stop": 146,
+            "replacement_length": 4
+          }
+        ]
+      },
+      "0": {
+        "old_length": 8139,
+        "new_length": 8140,
+        "edits": [
+          {
+            "start": 141,
+            "stop": 144,
+            "replacement_length": 4
+          }
+        ]
+      }
+    },
+    "selected": {
+      "2": [
+        "A2",
+        "A2_10"
+      ],
+      "1": [
+        "A1",
+        "CB_10"
+      ],
+      "0": [
+        "A1",
+        "CB_10"
+      ]
+    },
+    "completion": {
+      "1": 2.9139653065311935,
+      "0": 5.729020444745028,
+      "2": 3.4146160736996363
+    },
+    "order": [
+      "2"
+    ]
+  },
+  {
+    "environment": "B",
+    "context": 16384,
+    "workload": "doc",
+    "deletion": "update",
+    "models": {
+      "2": "qwen17",
+      "1": "llama3",
+      "0": "qwen4"
+    },
+    "weights": {
+      "2": 4.0,
+      "1": 2.0,
+      "0": 1.0
+    },
+    "geometry": {
+      "2": {
+        "old_length": 16382,
+        "new_length": 16385,
+        "edits": [
+          {
+            "start": 298,
+            "stop": 302,
+            "replacement_length": 7
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16402,
+        "new_length": 16405,
+        "edits": [
+          {
+            "start": 315,
+            "stop": 319,
+            "replacement_length": 7
+          }
+        ]
+      },
+      "0": {
+        "old_length": 16382,
+        "new_length": 16385,
+        "edits": [
+          {
+            "start": 298,
+            "stop": 302,
+            "replacement_length": 7
+          }
+        ]
+      }
+    },
+    "selected": {
+      "2": [
+        "A2",
+        "A2_20"
+      ],
+      "1": [
+        "A1",
+        "WINDOW_50"
+      ],
+      "0": [
+        "A1",
+        "WINDOW_50"
+      ]
+    },
+    "completion": {
+      "1": 10.653662234473202,
+      "0": 19.30923346676966,
+      "2": 6.559438165522533
+    },
+    "order": [
+      "2"
+    ]
+  },
+  {
+    "environment": "A",
+    "context": 16384,
+    "workload": "d1",
+    "deletion": "behavioral",
+    "models": {
+      "0": "qwen4",
+      "2": "qwen4",
+      "1": "qwen4"
+    },
+    "weights": {
+      "0": 1.0,
+      "2": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "0": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "2": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      }
+    },
+    "selected": {
+      "0": [
+        "A2",
+        "A2_20"
+      ],
+      "2": [
+        "A2",
+        "A2_20"
+      ],
+      "1": [
+        "A2",
+        "A2_20"
+      ]
+    },
+    "completion": {
+      "0": 14.045286314096302,
+      "2": 14.19476186297834,
+      "1": 14.022353522945195
+    },
+    "order": [
+      "0",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "environment": "B",
+    "context": 16384,
+    "workload": "d1",
+    "deletion": "behavioral",
+    "models": {
+      "2": "qwen17",
+      "0": "qwen4",
+      "1": "llama3"
+    },
+    "weights": {
+      "2": 1.0,
+      "0": 1.0,
+      "1": 1.0
+    },
+    "geometry": {
+      "2": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "0": {
+        "old_length": 16428,
+        "new_length": 16398,
+        "edits": [
+          {
+            "start": 277,
+            "stop": 308,
+            "replacement_length": 1
+          }
+        ]
+      },
+      "1": {
+        "old_length": 16408,
+        "new_length": 16380,
+        "edits": [
+          {
+            "start": 293,
+            "stop": 322,
+            "replacement_length": 1
+          }
+        ]
+      }
+    },
+    "selected": {
+      "2": [
+        "A4",
+        "REF"
+      ],
+      "0": [
+        "A2",
+        "A2_20"
+      ],
+      "1": [
+        "A4",
+        "REF"
+      ]
+    },
+    "completion": {
+      "2": 10.231941594043747,
+      "1": 16.427761101396754,
+      "0": 14.454913049237803
+    },
+    "order": [
+      "0"
+    ]
+  }
+]

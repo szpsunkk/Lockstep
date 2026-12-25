@@ -1,0 +1,109 @@
+environment,workload,deletion,method,cases,mean_completion_s,makespan_s,paired_FR_delta_percent,status,cohort
+A,doc,update,FR,10,25.414190103843186,25.499691374367103,,measured,native baseline
+A,doc,update,ER,10,2.079976236835743,2.10603448189795,,measured,native baseline
+A,doc,update,LR,10,19.67359087220393,20.01836605439894,,measured,native baseline
+A,doc,update,CB,10,25.38319327014809,25.492801533080637,,measured,CacheBlend comparison
+A,doc,update,ST,10,53.12928440235555,53.432089533191174,,measured,native baseline
+A,doc,update,HF,10,25.04223596258089,25.141352703329176,,measured,native baseline
+A,doc,update,Lockstep-Fixed-A3,10,80.84597255879392,81.51912226923741,,measured,native baseline
+A,doc,update,Lockstep-serial,10,24.36826779344119,25.05222523654811,,measured,native baseline
+A,doc,update,Lockstep,10,14.337833078267675,14.35503991204314,-43.606869679774086,measured,native baseline
+A,code,update,FR,10,11.171831091089796,11.218745918245986,,measured,native baseline
+A,code,update,ER,10,1.2843538462960473,1.310597186209634,,measured,native baseline
+A,code,update,LR,10,15.426642498234287,15.75542302057147,,measured,native baseline
+A,code,update,CB,10,4.595175709109753,4.6835486316122115,,measured,local code candidate
+A,code,update,ST,10,19.72998968938676,19.990943656070158,,measured,native baseline
+A,code,update,HF,10,2.614039027675365,2.7194009330123663,,measured,native baseline
+A,code,update,Lockstep-Fixed-A3,10,22.75148244202137,23.25861692102626,,measured,native baseline
+A,code,update,Lockstep-serial,10,8.628428651951253,8.635372292483225,,measured,native baseline
+A,code,update,Lockstep,10,4.902430337310458,4.973022887017578,-55.88837588218015,measured,local code candidate
+A,d1,behavioral,FR,10,25.27016125402103,25.387619877466932,,measured,native baseline
+A,d1,behavioral,ER,,,,,not applicable,
+A,d1,behavioral,LR,10,20.52864648417259,20.72157912957482,,measured,native baseline
+A,d1,behavioral,CB,10,25.445098587156586,25.541622515534982,,measured,CacheBlend comparison
+A,d1,behavioral,ST,10,54.23476884809012,55.4389923310373,,measured,native baseline
+A,d1,behavioral,HF,10,7.1440642177282525,7.218121346784756,,measured,native baseline
+A,d1,behavioral,Lockstep-Fixed-A3,10,81.30360589160894,82.65950566204265,,measured,native baseline
+A,d1,behavioral,Lockstep-serial,,,,,same as Lockstep,
+A,d1,behavioral,Lockstep,9,25.667800886090845,26.010637746192515,0.7222358091179881,measured,local document candidate and guard
+A,d1,strict,FR,10,25.12218146553884,25.213736635865644,,measured,native baseline
+A,d1,strict,ER,,,,,not applicable,
+A,d1,strict,LR,,,,,not applicable,
+A,d1,strict,CB,,,,,not applicable,
+A,d1,strict,ST,10,53.216128202853724,53.91212072968483,,measured,native baseline
+A,d1,strict,HF,10,25.106591023349516,25.194156014127657,,measured,native baseline
+A,d1,strict,Lockstep-Fixed-A3,10,331.219275795777,335.6379257075023,,measured,native baseline
+A,d1,strict,Lockstep-serial,,,,,same as Lockstep,
+A,d1,strict,Lockstep,10,25.25973442282217,25.36867046658881,0.10335230023645892,measured,native baseline
+B,doc,update,FR,10,17.32788595984069,25.279066091403365,,measured,native baseline
+B,doc,update,ER,10,1.4487530734234801,2.0800749689806253,,measured,native baseline
+B,doc,update,LR,10,13.328233405016363,19.401542952749878,,measured,native baseline
+B,doc,update,CB,10,17.33665248223891,25.20188412978314,,measured,CacheBlend comparison
+B,doc,update,ST,10,38.3006037325443,52.72993505652994,,measured,native baseline
+B,doc,update,HF,10,13.292960643845921,24.8573470688425,,measured,native baseline
+B,doc,update,Lockstep-Fixed-A3,10,59.90265143266879,78.4465113056358,,measured,native baseline
+B,doc,update,Lockstep-serial,10,16.100678853457794,25.040953159099445,,measured,native baseline
+B,doc,update,Lockstep,10,11.736896716446305,14.21388786053285,-32.076871987293174,measured,local document candidate and guard
+B,code,update,FR,10,7.85505148419179,11.141294171102345,,measured,native baseline
+B,code,update,ER,10,0.9265102988574654,1.2671563848853111,,measured,native baseline
+B,code,update,LR,10,10.580246037648369,15.196255821269006,,measured,native baseline
+B,code,update,CB,10,3.2912293632980436,4.517717603594065,,measured,local code candidate
+B,code,update,ST,10,13.92022905847989,18.485161668853834,,measured,native baseline
+B,code,update,HF,10,1.7782319746911526,2.54974327259697,,measured,native baseline
+B,code,update,Lockstep-Fixed-A3,10,19.249590140379343,26.664872051682323,,measured,native baseline
+B,code,update,Lockstep-serial,10,6.94268817602036,11.033613899955526,,measured,native baseline
+B,code,update,Lockstep,10,3.4831713793488843,4.7809427860192955,-55.215211482613825,measured,local code candidate
+B,d1,behavioral,FR,10,17.185746684204787,24.964393629925326,,measured,native baseline
+B,d1,behavioral,ER,,,,,not applicable,
+B,d1,behavioral,LR,10,13.654538406369586,20.356519886059687,,measured,native baseline
+B,d1,behavioral,CB,10,17.381621841263645,25.29926548199728,,measured,CacheBlend comparison
+B,d1,behavioral,ST,10,40.506010438393176,53.38139690994285,,measured,native baseline
+B,d1,behavioral,HF,10,4.619303684293603,7.073203103849664,,measured,native baseline
+B,d1,behavioral,Lockstep-Fixed-A3,10,61.07005987075778,80.98896686104126,,measured,native baseline
+B,d1,behavioral,Lockstep-serial,,,,,same as Lockstep,
+B,d1,behavioral,Lockstep,10,16.20128589527061,25.0380743406713,-6.12605714452657,measured,native baseline
+B,d1,strict,FR,10,17.21457201700347,25.000119880540296,,measured,native baseline
+B,d1,strict,ER,,,,,not applicable,
+B,d1,strict,LR,,,,,not applicable,
+B,d1,strict,CB,,,,,not applicable,
+B,d1,strict,ST,10,40.42761546303518,52.85162204457447,,measured,native baseline
+B,d1,strict,HF,10,17.163562112643074,24.95626327651553,,measured,native baseline
+B,d1,strict,Lockstep-Fixed-A3,10,266.3127920822396,311.0588690810837,,measured,native baseline
+B,d1,strict,Lockstep-serial,,,,,same as Lockstep,
+B,d1,strict,Lockstep,10,17.206853215737887,25.049068632535636,0.21101466936461755,measured,native baseline
+C,doc,update,FR,10,42.14135408611037,143.9227185966447,,measured,"VPN devices, tier 1"
+C,doc,update,ER,10,3.175791728659533,9.238563092891127,,measured,"VPN devices, tier 2"
+C,doc,update,LR,10,20.013865218381397,60.752792628947645,,measured,"VPN devices, tier 1"
+C,doc,update,CB,10,52.0823737696046,183.702779348474,,measured,"VPN devices, tier 2"
+C,doc,update,ST,10,53.2933506303234,180.203951431904,,measured,"VPN devices, tier 2"
+C,doc,update,HF,10,40.77924915589392,143.43363953521475,,measured,"VPN devices, tier 1"
+C,doc,update,Lockstep-Fixed-A3,10,121.55300379975233,270.4916931851767,,measured,"VPN devices, tier 2"
+C,doc,update,Lockstep-serial,10,20.35089609923307,58.258885875344276,,measured,"VPN devices, tier 2"
+C,doc,update,Lockstep,10,13.476547364029102,34.20886868843809,-68.09809282590318,measured,"VPN devices, tier 1"
+C,code,update,FR,10,51.943825916037895,183.48198178550228,,measured,"VPN devices, tier 1"
+C,code,update,ER,10,3.2346520122373477,9.60872198548168,,measured,"VPN devices, tier 2"
+C,code,update,LR,10,60.33928206865676,206.33635868132114,,measured,"VPN devices, tier 1"
+C,code,update,CB,10,13.632081577554345,41.31485091242939,,measured,"VPN devices, tier 2"
+C,code,update,ST,10,53.98267278436106,180.19738969765604,,measured,"VPN devices, tier 2"
+C,code,update,HF,10,5.817782971658744,14.597846975084394,,measured,"VPN devices, tier 1"
+C,code,update,Lockstep-Fixed-A3,10,68.87869554932695,159.61112500494346,,measured,"VPN devices, tier 2"
+C,code,update,Lockstep-serial,10,17.437308245222084,47.736689063720405,,measured,"VPN devices, tier 2"
+C,code,update,Lockstep,10,9.803854182362556,25.98359254747629,-80.99092719285109,measured,"VPN devices, tier 1"
+D,doc,update,FR,9,37.83836599588394,140.56879409961402,,measured,"VPN devices, tier 1"
+D,doc,update,ER,,,,,not measured,
+D,doc,update,LR,9,20.95457847341895,59.762421877123415,,measured,"VPN devices, tier 2"
+D,doc,update,CB,,,,,not measured,
+D,doc,update,ST,,,,,not measured,
+D,doc,update,HF,9,36.38655538875609,138.91340490803123,,measured,"VPN devices, tier 2"
+D,doc,update,Lockstep-Fixed-A3,,,,,not measured,
+D,doc,update,Lockstep-serial,,,,,not measured,
+D,doc,update,Lockstep,9,14.26921025570482,36.714303384535015,-62.452837589402456,measured,"VPN devices, tier 1"
+D,code,update,FR,10,54.32783012585715,224.5241625593044,,measured,"VPN devices, tier 1"
+D,code,update,ER,,,,,not measured,
+D,code,update,LR,10,42.30347702289,123.8388369595632,,measured,"VPN devices, tier 2"
+D,code,update,CB,,,,,not measured,
+D,code,update,ST,,,,,not measured,
+D,code,update,HF,10,4.840939075592905,11.872555622365326,,measured,"VPN devices, tier 2"
+D,code,update,Lockstep-Fixed-A3,,,,,not measured,
+D,code,update,Lockstep-serial,,,,,not measured,
+D,code,update,Lockstep,10,12.15669822273776,32.54559976560995,-75.58188347793754,measured,"VPN devices, tier 1"

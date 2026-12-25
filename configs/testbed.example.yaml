@@ -1,0 +1,46 @@
+# Replace every angle-bracket placeholder before use. All paths are relative
+# to this configuration file; credentials are never stored in this schema.
+environment: B
+context: 8192
+workload_path: <tokenized-workload.json>
+profiles_path: ../lockstep/data/profiles.json
+runtime:
+  output_dir: ../outputs
+  cpu_threads: 4
+hub:
+  host: <hub-host>
+  bind: <hub-bind-address>
+  port: 19071
+  compute: cuda
+models:
+  qwen4: {path: <qwen-4b-directory>, executor: native}
+  llama3: {path: <llama-3b-directory>, executor: fast}
+  qwen17: {path: <qwen-1.7b-directory>, executor: native}
+devices:
+  '0':
+    host: <device-one-host>
+    bind: <device-one-bind-address>
+    port: 19072
+    model: qwen4
+    compute: cuda
+    weight: 1
+    link_mbps: 65
+    private_ids: [7, 8, 9]
+  '1':
+    host: <device-two-host>
+    bind: <device-two-bind-address>
+    port: 19072
+    model: llama3
+    compute: cuda
+    weight: 1
+    link_mbps: 65
+    private_ids: [8, 8, 9]
+  '2':
+    host: <device-three-host>
+    bind: <device-three-bind-address>
+    port: 19072
+    model: qwen17
+    compute: cuda
+    weight: 1
+    link_mbps: 65
+    private_ids: [9, 8, 9]

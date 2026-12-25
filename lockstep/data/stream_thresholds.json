@@ -1,0 +1,34 @@
+{
+  "llama3_doc": {
+    "tau": 92.1346006875392,
+    "target_fraction": 0.2,
+    "actual_mean_fraction": 0.2000000215632027,
+    "iterations": 64,
+    "tau_hi": 55.26040711830137,
+    "answers_used": false
+  },
+  "llama3_code": {
+    "tau": 73.11976023233728,
+    "target_fraction": 0.1,
+    "actual_mean_fraction": 0.10000020958946534,
+    "iterations": 64,
+    "tau_hi": 56.98685890896013,
+    "answers_used": false
+  },
+  "qwen4_doc": {
+    "tau": 488.7386203608476,
+    "target_fraction": 0.2,
+    "actual_mean_fraction": 0.19999989040800692,
+    "iterations": 64,
+    "tau_hi": 161.13773789152037,
+    "answers_used": false
+  },
+  "qwen4_code": {
+    "tau": 283.78926148969913,
+    "target_fraction": 0.1,
+    "actual_mean_fraction": 0.1000002296576313,
+    "iterations": 64,
+    "tau_hi": 156.99093950609677,
+    "answers_used": false
+  }
+}

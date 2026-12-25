@@ -1,0 +1,22 @@
+{
+  "acceptance": "fixed",
+  "a2_rung": {
+    "doc": "A2_20",
+    "code": "A2_10",
+    "d1_behavioral": "A2_20"
+  },
+  "a3_rung": {
+    "doc": "A2_20",
+    "code": "A2_10",
+    "d1_behavioral": "A2_20"
+  },
+  "a3_bits": [
+    "int8",
+    "bf16"
+  ],
+  "a3_default_bits": "int8",
+  "window_rung_LR": {
+    "doc": "WINDOW_50",
+    "code": "REF"
+  }
+}

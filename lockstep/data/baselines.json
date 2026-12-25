@@ -1,0 +1,50 @@
+{
+  "cb_rung": {
+    "doc": "REF",
+    "code": "CB_10"
+  },
+  "hf_choices": {
+    "qwen4": {
+      "code": {
+        "0": "WINDOW_2",
+        "1": "WINDOW_5"
+      },
+      "d1": {
+        "0": "WINDOW_1",
+        "1": "WINDOW_1"
+      },
+      "doc": {
+        "0": "REF",
+        "1": "WINDOW_50"
+      }
+    },
+    "llama3": {
+      "code": {
+        "0": "WINDOW_10",
+        "1": "WINDOW_2"
+      },
+      "d1": {
+        "0": "WINDOW_1",
+        "1": "WINDOW_1"
+      },
+      "doc": {
+        "0": "WINDOW_20",
+        "1": "WINDOW_20"
+      }
+    },
+    "qwen17": {
+      "code": {
+        "0": "WINDOW_2",
+        "1": "WINDOW_5"
+      },
+      "d1": {
+        "0": "WINDOW_1",
+        "1": "WINDOW_1"
+      },
+      "doc": {
+        "0": "REF",
+        "1": "WINDOW_50"
+      }
+    }
+  }
+}

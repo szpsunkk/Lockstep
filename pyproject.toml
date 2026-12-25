@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lockstep-kv"
+version = "0.1.0"
+description = "Verifiable KV cache repair for collaborative language model agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = ["torch>=2.5,<2.7", "transformers==4.51.3", "numpy>=1.24", "scipy>=1.10", "msgpack>=1", "PyYAML>=6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "ruff==0.17.6", "build>=1", "wheel>=0.45"]
+plots = ["matplotlib>=3.7"]
+workloads = ["pandas>=2", "pyarrow>=14,<20"]
+
+[tool.setuptools.packages.find]
+include = ["lockstep*"]
+
+[tool.setuptools.package-data]
+lockstep = ["data/*.json"]
+
+[tool.ruff]
+line-length = 100
+exclude = [".venv", "build", "dist", "outputs"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+ignore = ["E731"]

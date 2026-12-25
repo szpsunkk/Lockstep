@@ -1,0 +1,957 @@
+{
+  "environments": {
+    "A": {
+      "contexts": {
+        "8192": {
+          "qwen4": {
+            "full_recompute_seconds": {
+              "8192": 10.028892521513626
+            },
+            "install_seconds_per_byte": 4.005509232294958e-09,
+            "bytes_per_token": {
+              "8": 76032,
+              "16": 147456
+            },
+            "geometry": {
+              "layers": 36,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              1.468143239208007,
+              0.00045622753707882626
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.06060606060606061,
+              "tolerance": 6,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 87,
+              "batched_agree": 87,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "8192": 0.7506461672019213
+            },
+            "private_seconds": {
+              "8192": 0.8101138570345938
+            },
+            "begin_seconds": 2.083920456469059,
+            "historical_segments": {
+              "8192": 30.0
+            },
+            "full_cache_rehome_seconds": {
+              "8192": 0.0004866223316639662
+            },
+            "strict_begin_seconds": 1.9155240938998759,
+            "report_sketch_seconds": {
+              "8192": 0.40532435360364616
+            },
+            "hub_components": {
+              "reference": 2.8588423361070454,
+              "sigma": 0.599458945915103,
+              "swap": 0.7267059860751033,
+              "group_prepare": 0.824956270866096,
+              "action_setup": 0.00041894474998116493,
+              "replay_per_token": 0.000742344132982403,
+              "private": 0.11265833675861359,
+              "sketch": 0.14958435576409101,
+              "install_per_token": 0.0005646195996116667,
+              "quantize_per_token": 0.0002624091820236836,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.4385968539863825,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": true,
+              "devices": {
+                "0": {
+                  "FR_s": 11.39107267698273,
+                  "streaming_tail_s": 1.410356520442292,
+                  "serial_tail_s": 2.8824599129147828,
+                  "receipt_s": 0.006524514872580767
+                },
+                "1": {
+                  "FR_s": 11.322239593137056,
+                  "streaming_tail_s": 1.5186523131560534,
+                  "serial_tail_s": 2.984922556206584,
+                  "receipt_s": 0.0071973372250795364
+                },
+                "2": {
+                  "FR_s": 11.451093524228781,
+                  "streaming_tail_s": 1.433408795390278,
+                  "serial_tail_s": 2.7006018860265613,
+                  "receipt_s": 0.022295773029327393
+                }
+              },
+              "startup_s": 0.05996409594081342,
+              "startup_by_method": {
+                "Lockstep": 0.05996409594081342,
+                "Lockstep-serial": 0.06445410382002592
+              },
+              "streaming": {
+                "release_s": 4.965503229526803,
+                "queue_s": 5.609040362527594,
+                "swap_s": 0.7634607558138669,
+                "probe_mode": "parallel_trace",
+                "probe_release_s": 4.09480047179386,
+                "paired_change_s": -0.6815786203369498,
+                "post_release_persistence_cleanup_s": 0.6435371330007911
+              },
+              "serial": {
+                "release_s": 5.6537812780588865,
+                "queue_s": 5.923150816000998,
+                "swap_s": 0.7968329638242722,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 5.101707857102156,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.2693695379421115
+              }
+            },
+            "cb_replay": {
+              "stage": "CB_10",
+              "fit": "median_seconds_per_token_through_origin",
+              "shallow_seconds_per_suffix_token": 7.96416785652042e-05,
+              "deep_seconds_per_selected_token": 0.0022323829908053997
+            },
+            "stale_shape": {
+              "alpha_s": 0.28141642082482576,
+              "beta_s_per_rotated_tail_token": 0.00026849213896216475,
+              "fit": "alpha_median_zero_shift_beta_median_residual_per_tail"
+            }
+          }
+        },
+        "16384": {
+          "qwen4": {
+            "full_recompute_seconds": {
+              "16384": 24.01406998722814
+            },
+            "install_seconds_per_byte": 3.5920581957018078e-09,
+            "bytes_per_token": {
+              "8": 76032,
+              "16": 147456
+            },
+            "geometry": {
+              "layers": 36,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              2.1144505103099314,
+              0.0
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.06060606060606061,
+              "tolerance": 6,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 87,
+              "batched_agree": 87,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "16384": 1.2100527037400752
+            },
+            "private_seconds": {
+              "16384": 1.3288515934254974
+            },
+            "begin_seconds": 5.687694256892428,
+            "historical_segments": {
+              "16384": 101.0
+            },
+            "full_cache_rehome_seconds": {
+              "16384": 0.0002402213867753744
+            },
+            "strict_begin_seconds": 5.508502902695909,
+            "report_sketch_seconds": {
+              "16384": 0.4133730954490602
+            },
+            "hub_components": {
+              "reference": 7.703863197937608,
+              "sigma": 1.2334079262800515,
+              "swap": 0.7587988520972431,
+              "group_prepare": 3.71429636888206,
+              "action_setup": 0.0005400888621807098,
+              "replay_per_token": 0.0005965903572552486,
+              "private": 0.24926074780523777,
+              "sketch": 0.158270045183599,
+              "install_per_token": 0.00036975974869853426,
+              "quantize_per_token": 0.00028851157477897277,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.7997750444337726,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": true,
+              "devices": {
+                "0": {
+                  "FR_s": 25.17298776237294,
+                  "streaming_tail_s": 4.270929519319907,
+                  "serial_tail_s": 12.281075422186404,
+                  "receipt_s": 0.019141749013215303
+                },
+                "1": {
+                  "FR_s": 25.65947511419654,
+                  "streaming_tail_s": 4.2479967281688005,
+                  "serial_tail_s": 10.21533858217299,
+                  "receipt_s": 0.01389613701030612
+                },
+                "2": {
+                  "FR_s": 26.572150524239987,
+                  "streaming_tail_s": 4.420405068201944,
+                  "serial_tail_s": 9.803986608982086,
+                  "receipt_s": 0.006681170780211687
+                }
+              },
+              "startup_s": 0.0737082848791033,
+              "startup_by_method": {
+                "Lockstep": 0.0737082848791033,
+                "Lockstep-serial": 0.10041023325175047
+              },
+              "streaming": {
+                "release_s": 9.700648509897292,
+                "queue_s": 10.468440202996135,
+                "swap_s": 0.8531263656914234,
+                "probe_mode": "parallel_trace",
+                "probe_release_s": 9.250988816376776,
+                "paired_change_s": -3.7075493605807424,
+                "post_release_persistence_cleanup_s": 0.7677916930988431
+              },
+              "serial": {
+                "release_s": 14.015164361800998,
+                "queue_s": 14.575538146309555,
+                "swap_s": 0.8378136642277241,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 13.573997096624225,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.5603737845085561
+              }
+            },
+            "window_replay": {
+              "rung": "WINDOW_50",
+              "fit": "median_seconds_per_token_through_origin",
+              "seconds_per_token": 0.0017042456812380305
+            }
+          }
+        }
+      }
+    },
+    "B": {
+      "contexts": {
+        "8192": {
+          "qwen4": {
+            "full_recompute_seconds": {
+              "8192": 10.028892521513626
+            },
+            "install_seconds_per_byte": 4.005509232294958e-09,
+            "bytes_per_token": {
+              "8": 76032,
+              "16": 147456
+            },
+            "geometry": {
+              "layers": 36,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              1.468143239208007,
+              0.00045622753707882626
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.06060606060606061,
+              "tolerance": 6,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 87,
+              "batched_agree": 87,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "8192": 0.7506461672019213
+            },
+            "private_seconds": {
+              "8192": 0.8101138570345938
+            },
+            "begin_seconds": 2.083920456469059,
+            "historical_segments": {
+              "8192": 30.0
+            },
+            "full_cache_rehome_seconds": {
+              "8192": 0.0004866223316639662
+            },
+            "strict_begin_seconds": 1.9155240938998759,
+            "report_sketch_seconds": {
+              "8192": 0.40532435360364616
+            },
+            "hub_components": {
+              "reference": 2.8588423361070454,
+              "sigma": 0.599458945915103,
+              "swap": 0.7267059860751033,
+              "group_prepare": 0.824956270866096,
+              "action_setup": 0.0009296168573200703,
+              "replay_per_token": 0.0009086329896363214,
+              "private": 0.11140206782147288,
+              "sketch": 0.15079795708879828,
+              "install_per_token": 0.0005646195996116667,
+              "quantize_per_token": 0.0002624091820236836,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.4385968539863825,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": true,
+              "devices": {
+                "0": {
+                  "FR_s": 11.274622288066894,
+                  "streaming_tail_s": 1.3647282051388174,
+                  "serial_tail_s": 2.821380898822099,
+                  "receipt_s": 0.005732073914259672
+                }
+              },
+              "startup_s": 0.06443564547225833,
+              "startup_by_method": {
+                "Lockstep": 0.06443564547225833,
+                "Lockstep-serial": 0.06127163488417864
+              },
+              "streaming": {
+                "release_s": 5.0076752244494855,
+                "queue_s": 5.651212357450277,
+                "swap_s": 0.7634607558138669,
+                "probe_mode": "parallel_trace",
+                "probe_release_s": 4.09480047179386,
+                "paired_change_s": -0.6815786203369498,
+                "post_release_persistence_cleanup_s": 0.6435371330007911
+              },
+              "serial": {
+                "release_s": 5.698011586908251,
+                "queue_s": 5.9673811248503625,
+                "swap_s": 0.7968329638242722,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 5.101707857102156,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.2693695379421115
+              }
+            },
+            "cb_replay": {
+              "stage": "CB_10",
+              "fit": "median_seconds_per_token_through_origin",
+              "shallow_seconds_per_suffix_token": 7.96416785652042e-05,
+              "deep_seconds_per_selected_token": 0.0022323829908053997
+            },
+            "stale_shape": {
+              "alpha_s": 0.28141642082482576,
+              "beta_s_per_rotated_tail_token": 0.00026849213896216475,
+              "fit": "alpha_median_zero_shift_beta_median_residual_per_tail"
+            }
+          },
+          "llama3": {
+            "full_recompute_seconds": {
+              "8192": 6.765854221070185
+            },
+            "install_seconds_per_byte": 3.5837125719058344e-09,
+            "bytes_per_token": {
+              "8": 59136,
+              "16": 114688
+            },
+            "geometry": {
+              "layers": 28,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              0.9755159991216513,
+              0.00023454486481139396
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.0,
+              "tolerance": 1,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 92,
+              "batched_agree": 92,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "8192": 0.4699333410244435
+            },
+            "private_seconds": {
+              "8192": 0.5191834326833487
+            },
+            "begin_seconds": 0.943721329793334,
+            "historical_segments": {
+              "8192": 0.0
+            },
+            "full_cache_rehome_seconds": {
+              "8192": 0.000483538955450058
+            },
+            "strict_begin_seconds": 0.7711234141606838,
+            "report_sketch_seconds": {
+              "8192": 0.3427024071570486
+            },
+            "hub_components": {
+              "reference": 1.8838919568806887,
+              "sigma": 0.22488440107554197,
+              "swap": 0.5607462078332901,
+              "group_prepare": 0.3228250262327492,
+              "action_setup": 0.0006783572025597095,
+              "replay_per_token": 0.0003959629951286634,
+              "private": 0.06976321106776595,
+              "sketch": 0.12064507883042097,
+              "install_per_token": 0.00013847445000351687,
+              "quantize_per_token": 0.00021608830157089173,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.12102322559803724,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": false,
+              "devices": {
+                "1": {
+                  "FR_s": 7.582971140276641,
+                  "streaming_tail_s": 1.5468429496320901,
+                  "serial_tail_s": 1.6878044133837378,
+                  "receipt_s": 0.007014838047325611
+                }
+              },
+              "startup_s": 0.06443564547225833,
+              "startup_by_method": {
+                "Lockstep": 0.06443564547225833,
+                "Lockstep-serial": 0.06127163488417864
+              },
+              "streaming": {
+                "release_s": 3.056260250043124,
+                "queue_s": 3.4693953981623054,
+                "swap_s": 0.5354315880686045,
+                "probe_mode": "legacy_trace",
+                "probe_release_s": 3.056260250043124,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.4131351481191814
+              },
+              "serial": {
+                "release_s": 3.019257956184447,
+                "queue_s": 3.3491924754343927,
+                "swap_s": 0.5602087820880115,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 3.019257956184447,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.3299345192499459
+              }
+            },
+            "cb_replay": {
+              "stage": "CB_10",
+              "fit": "median_seconds_per_token_through_origin",
+              "shallow_seconds_per_suffix_token": 6.878103188604463e-05,
+              "deep_seconds_per_selected_token": 0.001418923984249311
+            },
+            "stale_shape": {
+              "alpha_s": 0.37874832516536117,
+              "beta_s_per_rotated_tail_token": 3.169633953668538e-05,
+              "fit": "alpha_median_zero_shift_beta_median_residual_per_tail"
+            }
+          },
+          "qwen17": {
+            "full_recompute_seconds": {
+              "8192": 4.005599753232673
+            },
+            "install_seconds_per_byte": 5.025492166288201e-09,
+            "bytes_per_token": {
+              "8": 59136,
+              "16": 114688
+            },
+            "geometry": {
+              "layers": 28,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              0.5342106818600201,
+              0.0002737109979017112
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.06060606060606061,
+              "tolerance": 6,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 88,
+              "batched_agree": 88,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "8192": 0.3269595701713115
+            },
+            "private_seconds": {
+              "8192": 0.5019058026373386
+            },
+            "begin_seconds": 1.4227888355962932,
+            "historical_segments": {
+              "8192": 0.0
+            },
+            "full_cache_rehome_seconds": {
+              "8192": 0.00034217978827655315
+            },
+            "strict_begin_seconds": 1.3261533246841282,
+            "report_sketch_seconds": {
+              "8192": 0.29732439666986465
+            },
+            "hub_components": {
+              "reference": 1.5082837049849331,
+              "sigma": 0.36790313199162483,
+              "swap": 0.4914924460463226,
+              "group_prepare": 0.6626788289286196,
+              "action_setup": 0.0006645503453910351,
+              "replay_per_token": 0.0003593009807709747,
+              "private": 0.05203492101281881,
+              "sketch": 0.11921804212033749,
+              "install_per_token": 0.0004973920635670499,
+              "quantize_per_token": 0.0001893620674424916,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.3165130098350346,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": true,
+              "devices": {
+                "2": {
+                  "FR_s": 4.725593673996627,
+                  "streaming_tail_s": 1.0961323950756026,
+                  "serial_tail_s": 1.260632704814531,
+                  "receipt_s": 0.00451677804812789
+                }
+              },
+              "startup_s": 0.06443564547225833,
+              "startup_by_method": {
+                "Lockstep": 0.06443564547225833,
+                "Lockstep-serial": 0.06127163488417864
+              },
+              "streaming": {
+                "release_s": 2.2540480331517756,
+                "queue_s": 2.85179362911731,
+                "swap_s": 0.49961245618760586,
+                "probe_mode": "parallel_trace",
+                "probe_release_s": 2.2540480331517756,
+                "paired_change_s": -0.6347570610232651,
+                "post_release_persistence_cleanup_s": 0.5977455959655344
+              },
+              "serial": {
+                "release_s": 3.082878464832902,
+                "queue_s": 3.2873598029837012,
+                "swap_s": 0.5116268550045788,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 3.082878464832902,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.20448133815079927
+              }
+            },
+            "cb_replay": {
+              "stage": "CB_10",
+              "fit": "median_seconds_per_token_through_origin",
+              "shallow_seconds_per_suffix_token": 4.8033097392499555e-05,
+              "deep_seconds_per_selected_token": 0.000956024895474962
+            },
+            "stale_shape": {
+              "alpha_s": 0.18236339138820767,
+              "beta_s_per_rotated_tail_token": 0.0002016138015628602,
+              "fit": "alpha_median_zero_shift_beta_median_residual_per_tail"
+            }
+          }
+        },
+        "16384": {
+          "qwen4": {
+            "full_recompute_seconds": {
+              "16384": 24.01406998722814
+            },
+            "install_seconds_per_byte": 3.5920581957018078e-09,
+            "bytes_per_token": {
+              "8": 76032,
+              "16": 147456
+            },
+            "geometry": {
+              "layers": 36,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              2.1144505103099314,
+              0.0
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.06060606060606061,
+              "tolerance": 6,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 87,
+              "batched_agree": 87,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "16384": 1.2100527037400752
+            },
+            "private_seconds": {
+              "16384": 1.3288515934254974
+            },
+            "begin_seconds": 5.687694256892428,
+            "historical_segments": {
+              "16384": 101.0
+            },
+            "full_cache_rehome_seconds": {
+              "16384": 0.0002402213867753744
+            },
+            "strict_begin_seconds": 5.508502902695909,
+            "report_sketch_seconds": {
+              "16384": 0.4133730954490602
+            },
+            "hub_components": {
+              "reference": 7.703863197937608,
+              "sigma": 1.2334079262800515,
+              "swap": 0.7587988520972431,
+              "group_prepare": 3.71429636888206,
+              "action_setup": 0.7018974327947944,
+              "replay_per_token": 0.0004223887526951459,
+              "private": 0.18519991706125438,
+              "sketch": 0.1600814249832183,
+              "install_per_token": 0.00015910564271901442,
+              "quantize_per_token": 0.00028851157477897277,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.7997750444337726,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": true,
+              "devices": {
+                "0": {
+                  "FR_s": 25.252433516085148,
+                  "streaming_tail_s": 4.271573547739536,
+                  "serial_tail_s": 12.281075422186404,
+                  "receipt_s": 0.005810135044157505
+                }
+              },
+              "startup_s": 0.08596816915087402,
+              "startup_by_method": {
+                "Lockstep": 0.08596816915087402,
+                "Lockstep-serial": 0.08296752907335758
+              },
+              "streaming": {
+                "release_s": 10.097371332347393,
+                "queue_s": 10.865163025446236,
+                "swap_s": 0.8531263656914234,
+                "probe_mode": "parallel_trace",
+                "probe_release_s": 9.250988816376776,
+                "paired_change_s": -3.7075493605807424,
+                "post_release_persistence_cleanup_s": 0.7677916930988431
+              },
+              "serial": {
+                "release_s": 13.573997096624225,
+                "queue_s": 14.134370881132782,
+                "swap_s": 0.8378136642277241,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 13.573997096624225,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.5603737845085561
+              }
+            },
+            "window_replay": {
+              "rung": "WINDOW_50",
+              "fit": "median_seconds_per_token_through_origin",
+              "seconds_per_token": 0.0017042456812380305
+            }
+          },
+          "llama3": {
+            "full_recompute_seconds": {
+              "16384": 15.529928787844256
+            },
+            "install_seconds_per_byte": 3.4626132556843766e-09,
+            "bytes_per_token": {
+              "8": 59136,
+              "16": 114688
+            },
+            "geometry": {
+              "layers": 28,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              0.0,
+              0.0016357887153562987
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.0,
+              "tolerance": 1,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 92,
+              "batched_agree": 92,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "16384": 0.7404156159609556
+            },
+            "private_seconds": {
+              "16384": 0.8044760774355382
+            },
+            "begin_seconds": 1.8304921097587794,
+            "historical_segments": {
+              "16384": 0.0
+            },
+            "full_cache_rehome_seconds": {
+              "16384": 0.0004152008332312107
+            },
+            "strict_begin_seconds": 1.648675060365349,
+            "report_sketch_seconds": {
+              "16384": 0.37925865733996034
+            },
+            "hub_components": {
+              "reference": 5.170972048304975,
+              "sigma": 0.4286442738957703,
+              "swap": 0.5193861946463585,
+              "group_prepare": 0.8592037241905928,
+              "action_setup": 0.01310413097962737,
+              "replay_per_token": 0.0002540487789567095,
+              "private": 0.1789348789025098,
+              "sketch": 0.12295861006714404,
+              "install_per_token": 0.0001012385772784876,
+              "quantize_per_token": 0.0002041692090455756,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.23642020905390382,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": false,
+              "devices": {
+                "1": {
+                  "FR_s": 16.34179293224588,
+                  "streaming_tail_s": 2.123014415866646,
+                  "serial_tail_s": 5.9857843006029725,
+                  "receipt_s": 0.005255666095763445
+                }
+              },
+              "startup_s": 0.08596816915087402,
+              "startup_by_method": {
+                "Lockstep": 0.08596816915087402,
+                "Lockstep-serial": 0.08296752907335758
+              },
+              "streaming": {
+                "release_s": 6.8331353161484,
+                "queue_s": 8.08013447932899,
+                "swap_s": 0.49491091491654515,
+                "probe_mode": "legacy_trace",
+                "probe_release_s": 6.8331353161484,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 1.2469991631805897
+              },
+              "serial": {
+                "release_s": 6.986642855219543,
+                "queue_s": 8.23095757002011,
+                "swap_s": 0.5279502896592021,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 7.006559404078871,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 1.2443147148005664
+              }
+            },
+            "window_replay": {
+              "rung": "WINDOW_50",
+              "fit": "median_seconds_per_token_through_origin",
+              "seconds_per_token": 0.0011079879849423512
+            }
+          },
+          "qwen17": {
+            "full_recompute_seconds": {
+              "16384": 9.38503565103747
+            },
+            "install_seconds_per_byte": 3.8389880198586395e-09,
+            "bytes_per_token": {
+              "8": 59136,
+              "16": 114688
+            },
+            "geometry": {
+              "layers": 28,
+              "kv_heads": 8,
+              "head_dim": 128
+            },
+            "replay_coefficients": [
+              0.0,
+              0.001016446463941602
+            ],
+            "batch_tokens": 1024,
+            "board_gate": {
+              "passed": true,
+              "enable": true,
+              "questions": 93,
+              "E_m": 0.06060606060606061,
+              "tolerance": 6,
+              "complete": true,
+              "segmented_answered": 93,
+              "batched_answered": 93,
+              "segmented_agree": 88,
+              "batched_agree": 88,
+              "missing_segmented": [],
+              "missing_batched": [],
+              "batch_tokens": 1024
+            },
+            "full_private_seconds": {
+              "16384": 0.5066100780386478
+            },
+            "private_seconds": {
+              "16384": 0.8950937637127936
+            },
+            "begin_seconds": 4.045628674328327,
+            "historical_segments": {
+              "16384": 0.0
+            },
+            "full_cache_rehome_seconds": {
+              "16384": 0.00019041704945266247
+            },
+            "strict_begin_seconds": 3.9418774000369012,
+            "report_sketch_seconds": {
+              "16384": 0.3341541402041912
+            },
+            "hub_components": {
+              "reference": 3.814399458002299,
+              "sigma": 0.714945939835161,
+              "swap": 0.6184713677503169,
+              "group_prepare": 2.9038843703456223,
+              "action_setup": 0.5281527489423752,
+              "replay_per_token": 0.00016274595529493425,
+              "private": 0.08659021207131445,
+              "sketch": 0.12402674602344632,
+              "install_per_token": 0.0001246148445483912,
+              "quantize_per_token": 0.000214008119891505,
+              "w0": 0.0,
+              "generation": 0.0,
+              "answers": 0.0,
+              "audit": 0.0,
+              "shadow_overhead_a2": 0.0,
+              "shadow_overhead_a3": 0.0,
+              "distance": 0.6244833399541676,
+              "receipt_roundtrip": 0.005
+            },
+            "production": {
+              "parallel_enabled": true,
+              "devices": {
+                "2": {
+                  "FR_s": 10.145973424892873,
+                  "streaming_tail_s": 1.7163002742578999,
+                  "serial_tail_s": 4.1628869129653365,
+                  "receipt_s": 0.00445213308557868
+                }
+              },
+              "startup_s": 0.08596816915087402,
+              "startup_by_method": {
+                "Lockstep": 0.08596816915087402,
+                "Lockstep-serial": 0.08296752907335758
+              },
+              "streaming": {
+                "release_s": 4.757169722113758,
+                "queue_s": 5.351869702339172,
+                "swap_s": 0.4850515387952328,
+                "probe_mode": "parallel_trace",
+                "probe_release_s": 4.757169722113758,
+                "paired_change_s": -2.8845562492497265,
+                "post_release_persistence_cleanup_s": 0.594699980225414
+              },
+              "serial": {
+                "release_s": 8.024318807758391,
+                "queue_s": 8.444314090069383,
+                "swap_s": 0.5169590311124921,
+                "probe_mode": "serial_trace",
+                "probe_release_s": 8.024318807758391,
+                "paired_change_s": 0.0,
+                "post_release_persistence_cleanup_s": 0.4199952823109925
+              }
+            },
+            "window_replay": {
+              "rung": "WINDOW_50",
+              "fit": "median_seconds_per_token_through_origin",
+              "seconds_per_token": 0.0007074521043162281
+            }
+          }
+        }
+      }
+    }
+  },
+  "schema": 1
+}

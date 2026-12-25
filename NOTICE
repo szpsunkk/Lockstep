@@ -1,0 +1,27 @@
+Lockstep
+Copyright 2026 Lockstep contributors
+
+This distribution is licensed under Apache License 2.0.
+
+CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion
+(EuroSys 2025) informs the independent value-deviation selector in this package.
+The algorithm refreshes shallow layers, ranks second-layer value deviations,
+and replays selected positions in deeper layers. No CacheBlend author code is
+vendored or licensed by this distribution.
+
+vLLM (https://github.com/vllm-project/vllm), SGLang
+(https://github.com/sgl-project/sglang), and LMCache
+(https://github.com/LMCache/LMCache) are related systems and comparison references.
+The repository layout follows the packaging conventions illustrated by LMCache.
+These acknowledgments do not imply endorsement or a bundled dependency.
+
+PyTorch and Hugging Face Transformers remain separately licensed dependencies.
+The native decoder interfaces used here are provided by Transformers.
+
+Model weights are not included. Qwen3 weights use Apache-2.0. Llama 3.2 weights
+use the Llama 3.2 Community License. Users must obtain weights themselves and
+comply with the corresponding licenses and acceptable-use terms.
+
+Workload source repositories and dataset licensing are listed in
+tools/workload_sources.json. Their source text and dataset records are not
+distributed here. Reconstruction requires separately obtained inputs.

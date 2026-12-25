@@ -1,0 +1,37 @@
+{
+  "models": {
+    "qwen4": {
+      "board_gate": {
+        "complete": true,
+        "enable": true
+      },
+      "batch_tokens": 1024,
+      "full_recompute": {
+        "executor": "dense_native",
+        "chunk": 0
+      }
+    },
+    "qwen17": {
+      "board_gate": {
+        "complete": true,
+        "enable": true
+      },
+      "batch_tokens": 1024,
+      "full_recompute": {
+        "executor": "dense_native",
+        "chunk": 0
+      }
+    },
+    "llama3": {
+      "board_gate": {
+        "complete": true,
+        "enable": true
+      },
+      "batch_tokens": 1024,
+      "full_recompute": {
+        "executor": "dense_native",
+        "chunk": 0
+      }
+    }
+  }
+}
