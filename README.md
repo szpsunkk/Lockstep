@@ -17,6 +17,7 @@
 
 ## Updates
 
+- **2026/12**: Environment D now covers every baseline of Table IV (ER, CacheBlend, ST, Fixed-A3, and Serial, measured on later nights).
 - **2026/12**: Recorded results for two more environments with a laptop CPU and a Mac GPU on a VPN (C and D in Table IV), with per-case records.
 - **2026/11**: Code released together with our paper (under review).
 
@@ -60,10 +61,10 @@ The hub is a server with an RTX A5000. Environments A and B use three Jetson Ori
 | A | Strict deletion | 25.12 | – | – | **25.26** | +0.1% |
 | C | Documents, 8K | 42.14 | 20.01 | 52.08 | **13.48** | −68.1% |
 | C | Code, 8K | 51.94 | 60.34 | 13.63 | **9.80** | −81.0% |
-| D | Documents, 8K | 37.84 | 20.95 | n/m | **14.27** | −62.5% |
-| D | Code, 8K | 54.33 | 42.30 | n/m | **12.16** | −75.6% |
+| D | Documents, 8K | 37.84 | 20.95 | 37.94 | **14.27** | −62.5% |
+| D | Code, 8K | 54.33 | 42.30 | 12.75 | **12.16** | −75.6% |
 
-Lockstep's repair budgets are calibrated to answer like a full recompute (answer counts in Table III of the paper), and a full recompute uses up to 4.0× as much device energy until commit. On code in A and B, CacheBlend is about 0.2 s faster, while Lockstep also commits on an exact acknowledgment and audits every repair. On documents, CacheBlend's selection does not pass calibration and falls back to a full recompute. A strict deletion costs what a full recompute costs, with a guarantee by construction. With the laptop and the Mac on the VPN (C and D), Lockstep's change against full recompute is larger than in A and B. n/m: not measured. D's documents use nine cases, because FR's recompute on the Mac was non-finite in both attempts of the tenth case. Where the columns come from separate measurement blocks is documented in [`results/README.md`](results/README.md) and the paper. These are recorded measurements, not performance promises for other hardware.
+Lockstep's repair budgets are calibrated to answer like a full recompute (answer counts in Table III of the paper), and a full recompute uses up to 4.0× as much device energy until commit. On code in A and B, CacheBlend is about 0.2 s faster, while Lockstep also commits on an exact acknowledgment and audits every repair. On documents, CacheBlend's selection does not pass calibration and falls back to a full recompute. A strict deletion costs what a full recompute costs, with a guarantee by construction. With the laptop and the Mac on the VPN (C and D), Lockstep's change against full recompute is larger than in A and B. D's documents use nine cases, because FR's recompute on the Mac was non-finite in both attempts of the tenth case. Where the columns come from separate measurement blocks is documented in [`results/README.md`](results/README.md) and the paper. These are recorded measurements, not performance promises for other hardware.
 
 ## Getting Started
 

@@ -90,20 +90,20 @@ C,code,update,Lockstep-Fixed-A3,10,68.87869554932695,159.61112500494346,,measure
 C,code,update,Lockstep-serial,10,17.437308245222084,47.736689063720405,,measured,"VPN devices, tier 2"
 C,code,update,Lockstep,10,9.803854182362556,25.98359254747629,-80.99092719285109,measured,"VPN devices, tier 1"
 D,doc,update,FR,9,37.83836599588394,140.56879409961402,,measured,"VPN devices, tier 1"
-D,doc,update,ER,,,,,not measured,
+D,doc,update,ER,8,2.5643463068641723,7.519614413380623,,measured,"VPN devices, tier 3"
 D,doc,update,LR,9,20.95457847341895,59.762421877123415,,measured,"VPN devices, tier 2"
-D,doc,update,CB,,,,,not measured,
-D,doc,update,ST,,,,,not measured,
+D,doc,update,CB,9,37.936182292364535,141.73894593771547,,measured,"VPN devices, tier 3"
+D,doc,update,ST,9,39.24835515003652,143.07427596207708,,measured,"VPN devices, tier 3"
 D,doc,update,HF,9,36.38655538875609,138.91340490803123,,measured,"VPN devices, tier 2"
-D,doc,update,Lockstep-Fixed-A3,,,,,not measured,
-D,doc,update,Lockstep-serial,,,,,not measured,
+D,doc,update,Lockstep-Fixed-A3,9,182.18190327920018,375.0235556801781,,measured,"VPN devices, tier 3"
+D,doc,update,Lockstep-serial,9,18.509050513058902,47.23237748257816,,measured,"VPN devices, tier 3"
 D,doc,update,Lockstep,9,14.26921025570482,36.714303384535015,-62.452837589402456,measured,"VPN devices, tier 1"
 D,code,update,FR,10,54.32783012585715,224.5241625593044,,measured,"VPN devices, tier 1"
-D,code,update,ER,,,,,not measured,
+D,code,update,ER,10,2.5494658718816936,7.769130755215883,,measured,"VPN devices, tier 3"
 D,code,update,LR,10,42.30347702289,123.8388369595632,,measured,"VPN devices, tier 2"
-D,code,update,CB,,,,,not measured,
-D,code,update,ST,,,,,not measured,
+D,code,update,CB,10,12.747001097537577,27.152255803346634,,measured,"VPN devices, tier 3"
+D,code,update,ST,10,39.33386239577085,141.75152121670544,,measured,"VPN devices, tier 3"
 D,code,update,HF,10,4.840939075592905,11.872555622365326,,measured,"VPN devices, tier 2"
-D,code,update,Lockstep-Fixed-A3,,,,,not measured,
-D,code,update,Lockstep-serial,,,,,not measured,
+D,code,update,Lockstep-Fixed-A3,10,100.86371109569446,204.93298654723912,,measured,"VPN devices, tier 3"
+D,code,update,Lockstep-serial,10,14.898173535428942,37.6448785928078,,measured,"VPN devices, tier 3"
 D,code,update,Lockstep,10,12.15669822273776,32.54559976560995,-75.58188347793754,measured,"VPN devices, tier 1"

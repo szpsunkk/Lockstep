@@ -9,8 +9,8 @@ RESULTS = Path(__file__).resolve().parents[1] / "results"
 
 
 def test_recorded_cells_match_per_case_records():
-    # Environments C and D: nine methods in C and four measured methods in D, two workloads each.
-    assert check_latency(RESULTS) == 26
+    # Environments C and D: nine methods and two workloads each.
+    assert check_latency(RESULTS) == 36
 
 
 def test_cells_use_cases_with_fr_only():
