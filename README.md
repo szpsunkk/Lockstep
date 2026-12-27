@@ -155,25 +155,6 @@ If you use Lockstep, please cite our paper (under review; the entry will be upda
 }
 ```
 
-Related work that Lockstep builds on or compares with:
-
-```bibtex
-@inproceedings{yao2025cacheblend,
-  title     = {CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion},
-  author    = {Yao, Jiayi and Li, Hanchen and Liu, Yuhan and Ray, Siddhant and Cheng, Yihua and Zhang, Qizheng and Du, Kuntai and others},
-  booktitle = {Proc. ACM EuroSys},
-  pages     = {94--109},
-  year      = {2025},
-  doi       = {10.1145/3689031.3696098}
-}
-
-@article{liu2025lmcache,
-  title   = {LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference},
-  author  = {Liu, Yuhan and Cheng, Yihua and Yao, Jiayi and An, Yuwei and Chen, Xiaokun and Feng, Shaoting and Huang, Yuyang and Shen, Samuel and Zhang, Rui and Du, Kuntai and Jiang, Junchen},
-  journal = {arXiv preprint arXiv:2510.09665},
-  year    = {2025}
-}
-```
 
 ## License
 
